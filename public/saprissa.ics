@@ -115,8 +115,8 @@ DESCRIPTION:Primera División - Torneo de Apertura\nEstado: finalizado\nMin
 END:VEVENT
 BEGIN:VEVENT
 UID:0e349ab6e575a048@saprissa-calendar.ec5987
-DTSTAMP:20261018T164706Z
-SUMMARY:Olimpia - Deportivo Saprissa (2-1)
+DTSTAMP:20261204T191446Z
+SUMMARY:Club Olimpia - Deportivo Saprissa (2-1)
 DTSTART;TZID=America/Costa_Rica:20260827T203000
 DTEND;TZID=America/Costa_Rica:20260827T223000
 LOCATION:Estadio Nacional Chelato Uclés

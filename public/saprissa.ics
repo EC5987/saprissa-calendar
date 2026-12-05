@@ -333,4 +333,198 @@ DESCRIPTION:Primera División - Torneo de Apertura\nEstado: programado\nMin
  uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
  sa/6574
 END:VEVENT
+BEGIN:VEVENT
+UID:0e399352694baf5b@saprissa-calendar.ec5987
+DTSTAMP:20261205T015413Z
+SUMMARY:Deportivo Saprissa - Pérez Zeledón
+DTSTART;TZID=America/Costa_Rica:20270117T160000
+DTEND;TZID=America/Costa_Rica:20270117T180000
+LOCATION:Estadio Municipal de Pérez Zeledón
+DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
+ uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
+ sa/6574
+END:VEVENT
+BEGIN:VEVENT
+UID:8204c68fb272f422@saprissa-calendar.ec5987
+DTSTAMP:20261205T015413Z
+SUMMARY:Escorpiones de Belén - Deportivo Saprissa
+DTSTART;TZID=America/Costa_Rica:20270124T160000
+DTEND;TZID=America/Costa_Rica:20270124T180000
+LOCATION:Estadio Rafael Bolaños
+DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
+ uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
+ sa/6574
+END:VEVENT
+BEGIN:VEVENT
+UID:6898a0bddc2f2847@saprissa-calendar.ec5987
+DTSTAMP:20261205T015413Z
+SUMMARY:Deportivo Saprissa - Herediano
+DTSTART;TZID=America/Costa_Rica:20270131T160000
+DTEND;TZID=America/Costa_Rica:20270131T180000
+LOCATION:Estadio Ricardo Saprissa
+DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
+ uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
+ sa/6574
+END:VEVENT
+BEGIN:VEVENT
+UID:6360540a7c9c985f@saprissa-calendar.ec5987
+DTSTAMP:20261205T015413Z
+SUMMARY:Cartaginés - Deportivo Saprissa
+DTSTART;TZID=America/Costa_Rica:20270207T160000
+DTEND;TZID=America/Costa_Rica:20270207T180000
+LOCATION:Estadio Fello Meza
+DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
+ uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
+ sa/6574
+END:VEVENT
+BEGIN:VEVENT
+UID:0ad2269278c27b76@saprissa-calendar.ec5987
+DTSTAMP:20261205T015413Z
+SUMMARY:Deportivo Saprissa - Inter San Carlos
+DTSTART;TZID=America/Costa_Rica:20270214T160000
+DTEND;TZID=America/Costa_Rica:20270214T180000
+LOCATION:Estadio Ricardo Saprissa
+DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
+ uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
+ sa/6574
+END:VEVENT
+BEGIN:VEVENT
+UID:ef901543bff71961@saprissa-calendar.ec5987
+DTSTAMP:20261205T015413Z
+SUMMARY:Sporting - Deportivo Saprissa
+DTSTART;TZID=America/Costa_Rica:20270221T160000
+DTEND;TZID=America/Costa_Rica:20270221T180000
+LOCATION:Estadio Puente Piedra
+DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
+ uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
+ sa/6574
+END:VEVENT
+BEGIN:VEVENT
+UID:ec579f0026d2f533@saprissa-calendar.ec5987
+DTSTAMP:20261205T015413Z
+SUMMARY:Deportivo Saprissa - Alajuelense
+DTSTART;TZID=America/Costa_Rica:20270228T160000
+DTEND;TZID=America/Costa_Rica:20270228T180000
+DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
+ uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
+ sa/6574
+END:VEVENT
+BEGIN:VEVENT
+UID:de06913e7b3954b5@saprissa-calendar.ec5987
+DTSTAMP:20261205T015413Z
+SUMMARY:Puntarenas - Deportivo Saprissa
+DTSTART;TZID=America/Costa_Rica:20270303T160000
+DTEND;TZID=America/Costa_Rica:20270303T180000
+LOCATION:Estadio Lito Pérez
+DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
+ uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
+ sa/6574
+END:VEVENT
+BEGIN:VEVENT
+UID:d8d616554aa0d280@saprissa-calendar.ec5987
+DTSTAMP:20261205T015413Z
+SUMMARY:San Carlos - Deportivo Saprissa
+DTSTART;TZID=America/Costa_Rica:20270307T160000
+DTEND;TZID=America/Costa_Rica:20270307T180000
+LOCATION:Estadio Carlos Ugalde
+DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
+ uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
+ sa/6574
+END:VEVENT
+BEGIN:VEVENT
+UID:79ae8f90d594b49a@saprissa-calendar.ec5987
+DTSTAMP:20261205T015413Z
+SUMMARY:Deportivo Saprissa - Cartaginés
+DTSTART;TZID=America/Costa_Rica:20270314T160000
+DTEND;TZID=America/Costa_Rica:20270314T180000
+DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
+ uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
+ sa/6574
+END:VEVENT
+BEGIN:VEVENT
+UID:067061473df867d7@saprissa-calendar.ec5987
+DTSTAMP:20261205T015413Z
+SUMMARY:Herediano - Deportivo Saprissa
+DTSTART;TZID=America/Costa_Rica:20270321T160000
+DTEND;TZID=America/Costa_Rica:20270321T180000
+LOCATION:Estadio Carlos Alvarado
+DESCRIPTION:Primera División -\nEstado: programado\nMinuto a minuto:\nhttp
+ s://www.sofascore.com/es/football/team/deportivo-saprissa/6574
+END:VEVENT
+BEGIN:VEVENT
+UID:c184d2de217b07b8@saprissa-calendar.ec5987
+DTSTAMP:20261205T015413Z
+SUMMARY:Deportivo Saprissa - Escorpiones de Belén
+DTSTART;TZID=America/Costa_Rica:20270404T160000
+DTEND;TZID=America/Costa_Rica:20270404T180000
+DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
+ uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
+ sa/6574
+END:VEVENT
+BEGIN:VEVENT
+UID:bb0170013f3172b4@saprissa-calendar.ec5987
+DTSTAMP:20261205T015413Z
+SUMMARY:Inter San Carlos - Deportivo Saprissa
+DTSTART;TZID=America/Costa_Rica:20270411T160000
+DTEND;TZID=America/Costa_Rica:20270411T180000
+LOCATION:Estadio Carlos Ugalde
+DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
+ uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
+ sa/6574
+END:VEVENT
+BEGIN:VEVENT
+UID:924951d02767befa@saprissa-calendar.ec5987
+DTSTAMP:20261205T015413Z
+SUMMARY:Alajuelense - Deportivo Saprissa
+DTSTART;TZID=America/Costa_Rica:20270418T160000
+DTEND;TZID=America/Costa_Rica:20270418T180000
+LOCATION:Estadio Morera Soto
+DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
+ uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
+ sa/6574
+END:VEVENT
+BEGIN:VEVENT
+UID:6e1e81171fe8f6ac@saprissa-calendar.ec5987
+DTSTAMP:20261205T015413Z
+SUMMARY:Deportivo Saprissa - Sporting
+DTSTART;TZID=America/Costa_Rica:20270421T200000
+DTEND;TZID=America/Costa_Rica:20270421T220000
+LOCATION:Estadio Ricardo Saprissa
+DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
+ uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
+ sa/6574
+END:VEVENT
+BEGIN:VEVENT
+UID:763feba5d83ebe88@saprissa-calendar.ec5987
+DTSTAMP:20261205T015413Z
+SUMMARY:Deportivo Saprissa - San Carlos
+DTSTART;TZID=America/Costa_Rica:20270425T160000
+DTEND;TZID=America/Costa_Rica:20270425T180000
+LOCATION:Estadio Ricardo Saprissa
+DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
+ uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
+ sa/6574
+END:VEVENT
+BEGIN:VEVENT
+UID:b85f8f7939a56f53@saprissa-calendar.ec5987
+DTSTAMP:20261205T015413Z
+SUMMARY:Pérez Zeledón - Deportivo Saprissa
+DTSTART;TZID=America/Costa_Rica:20270502T160000
+DTEND;TZID=America/Costa_Rica:20270502T180000
+LOCATION:Estadio Municipal de Pérez Zeledón
+DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
+ uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
+ sa/6574
+END:VEVENT
+BEGIN:VEVENT
+UID:ff89d7791ec28f14@saprissa-calendar.ec5987
+DTSTAMP:20261205T015413Z
+SUMMARY:Deportivo Saprissa - Puntarenas
+DTSTART;TZID=America/Costa_Rica:20270509T160000
+DTEND;TZID=America/Costa_Rica:20270509T180000
+LOCATION:Estadio Ricardo Saprissa
+DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
+ uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
+ sa/6574
+END:VEVENT
 END:VCALENDAR

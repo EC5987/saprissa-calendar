@@ -433,10 +433,11 @@ DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
 END:VEVENT
 BEGIN:VEVENT
 UID:79ae8f90d594b49a@saprissa-calendar.ec5987
-DTSTAMP:20261205T015413Z
+DTSTAMP:20261208T021128Z
 SUMMARY:Deportivo Saprissa - Cartaginés
 DTSTART;TZID=America/Costa_Rica:20270314T160000
 DTEND;TZID=America/Costa_Rica:20270314T180000
+LOCATION:Estadio Ricardo Saprissa
 DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
  uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
  sa/6574
@@ -453,10 +454,11 @@ DESCRIPTION:Primera División -\nEstado: programado\nMinuto a minuto:\nhttp
 END:VEVENT
 BEGIN:VEVENT
 UID:c184d2de217b07b8@saprissa-calendar.ec5987
-DTSTAMP:20261205T015413Z
+DTSTAMP:20261208T021128Z
 SUMMARY:Deportivo Saprissa - Escorpiones de Belén
 DTSTART;TZID=America/Costa_Rica:20270404T160000
 DTEND;TZID=America/Costa_Rica:20270404T180000
+LOCATION:Estadio Ricardo Saprissa
 DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
  uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
  sa/6574

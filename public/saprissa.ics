@@ -313,12 +313,12 @@ DESCRIPTION:Primera División - Torneo de Apertura\nEstado: finalizado\nMin
 END:VEVENT
 BEGIN:VEVENT
 UID:49b122431a95a64b@saprissa-calendar.ec5987
-DTSTAMP:20261201T022200Z
-SUMMARY:L.D. Alajuelense - Deportivo Saprissa
+DTSTAMP:20261210T041434Z
+SUMMARY:L.D. Alajuelense - Deportivo Saprissa (1-0)
 DTSTART;TZID=America/Costa_Rica:20261209T200000
 DTEND;TZID=America/Costa_Rica:20261209T220000
 LOCATION:Estadio Alejandro Morera Soto
-DESCRIPTION:Primera División - Torneo de Apertura\nEstado: programado\nMin
+DESCRIPTION:Primera División - Torneo de Apertura\nEstado: finalizado\nMin
  uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
  sa/6574
 END:VEVENT

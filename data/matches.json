@@ -609,6 +609,27 @@
     "minute_by_minute_url": "https://www.sofascore.com/es/football/team/deportivo-saprissa/6574"
   },
   {
+    "id": "ea9d511884825d19",
+    "date": "2027-01-10",
+    "time": "16:00",
+    "timezone": "America/Costa_Rica",
+    "is_time_tbd": false,
+    "competition": "Primera División - Amistosos",
+    "home_team": "Deportivo Saprissa",
+    "away_team": "90 Minutos por la Vida",
+    "venue": null,
+    "status": "scheduled",
+    "home_score": null,
+    "away_score": null,
+    "source_url": "https://www.saprissa.com/partidos/2027-90minutosporlavida",
+    "live_score_url": "https://www.aiscore.com/team-deportivo-saprissa/o17pji0p20i27jw",
+    "last_seen_at": "2026-12-12T04:17:03.746259+00:00",
+    "source": "saprissa",
+    "source_match_id": null,
+    "saprissa_url": null,
+    "minute_by_minute_url": "https://www.sofascore.com/es/football/team/deportivo-saprissa/6574"
+  },
+  {
     "id": "0e399352694baf5b",
     "date": "2027-01-17",
     "time": "16:00",

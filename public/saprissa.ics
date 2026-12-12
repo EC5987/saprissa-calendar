@@ -334,6 +334,15 @@ DESCRIPTION:Primera División - Torneo de Apertura\nEstado: programado\nMin
  sa/6574
 END:VEVENT
 BEGIN:VEVENT
+UID:ea9d511884825d19@saprissa-calendar.ec5987
+DTSTAMP:20261212T041703Z
+SUMMARY:Deportivo Saprissa - 90 Minutos por la Vida
+DTSTART;TZID=America/Costa_Rica:20270110T160000
+DTEND;TZID=America/Costa_Rica:20270110T180000
+DESCRIPTION:Primera División - Amistosos\nEstado: programado\nMinuto a min
+ uto:\nhttps://www.sofascore.com/es/football/team/deportivo-saprissa/6574
+END:VEVENT
+BEGIN:VEVENT
 UID:0e399352694baf5b@saprissa-calendar.ec5987
 DTSTAMP:20261205T015413Z
 SUMMARY:Deportivo Saprissa - Pérez Zeledón

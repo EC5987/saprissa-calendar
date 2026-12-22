@@ -335,10 +335,10 @@ DESCRIPTION:Primera División - Torneo de Apertura\nEstado: finalizado\nMin
 END:VEVENT
 BEGIN:VEVENT
 UID:066b704ace1c0bbc@saprissa-calendar.ec5987
-DTSTAMP:20261215T124510Z
+DTSTAMP:20261222T090125Z
 SUMMARY:POR DEFINIR - Deportivo Saprissa
-DTSTART;TZID=America/Costa_Rica:20261223T200000
-DTEND;TZID=America/Costa_Rica:20261223T220000
+DTSTART;TZID=America/Costa_Rica:20261230T200000
+DTEND;TZID=America/Costa_Rica:20261230T220000
 LOCATION:Estadio Por definir
 DESCRIPTION:Primera División - Torneo de Apertura\nEstado: programado\nMin
  uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
@@ -346,10 +346,10 @@ DESCRIPTION:Primera División - Torneo de Apertura\nEstado: programado\nMin
 END:VEVENT
 BEGIN:VEVENT
 UID:a3be6f324e2adc8a@saprissa-calendar.ec5987
-DTSTAMP:20261215T124510Z
+DTSTAMP:20261222T090125Z
 SUMMARY:Deportivo Saprissa - POR DEFINIR
-DTSTART;TZID=America/Costa_Rica:20261226T160000
-DTEND;TZID=America/Costa_Rica:20261226T180000
+DTSTART;TZID=America/Costa_Rica:20270103T160000
+DTEND;TZID=America/Costa_Rica:20270103T180000
 LOCATION:Estadio Ricardo Saprissa
 DESCRIPTION:Primera División - Torneo de Apertura\nEstado: programado\nMin
  uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
@@ -398,6 +398,16 @@ DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
  sa/6574
 END:VEVENT
 BEGIN:VEVENT
+UID:767cb449932c3287@saprissa-calendar.ec5987
+DTSTAMP:20261222T090126Z
+SUMMARY:Deportivo Saprissa - Chivas
+DTSTART;TZID=America/Costa_Rica:20270202T200000
+DTEND;TZID=America/Costa_Rica:20270202T220000
+DESCRIPTION:Primera División - Copa de Campeones Concacaf\nEstado: program
+ ado\nMinuto a minuto:\nhttps://www.sofascore.com/es/football/team/deportiv
+ o-saprissa/6574
+END:VEVENT
+BEGIN:VEVENT
 UID:6360540a7c9c985f@saprissa-calendar.ec5987
 DTSTAMP:20261205T015413Z
 SUMMARY:Cartaginés - Deportivo Saprissa
@@ -429,6 +439,17 @@ LOCATION:Estadio Puente Piedra
 DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
  uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
  sa/6574
+END:VEVENT
+BEGIN:VEVENT
+UID:9a794ca7936e6d2d@saprissa-calendar.ec5987
+DTSTAMP:20261222T090126Z
+SUMMARY:Chivas - Deportivo Saprissa
+DTSTART;TZID=America/Costa_Rica:20270225T200000
+DTEND;TZID=America/Costa_Rica:20270225T220000
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:Primera División - Copa de Campeones Concacaf\nEstado: program
+ ado\nMinuto a minuto:\nhttps://www.sofascore.com/es/football/team/deportiv
+ o-saprissa/6574
 END:VEVENT
 BEGIN:VEVENT
 UID:ec579f0026d2f533@saprissa-calendar.ec5987

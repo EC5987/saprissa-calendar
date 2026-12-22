@@ -419,6 +419,17 @@ DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
  sa/6574
 END:VEVENT
 BEGIN:VEVENT
+UID:9a794ca7936e6d2d@saprissa-calendar.ec5987
+DTSTAMP:20261222T165318Z
+SUMMARY:Chivas - Deportivo Saprissa
+DTSTART;TZID=America/Costa_Rica:20270209T200000
+DTEND;TZID=America/Costa_Rica:20270209T220000
+LOCATION:Estadio Akron\, Guadalajara
+DESCRIPTION:Primera División - Copa de Campeones Concacaf\nEstado: program
+ ado\nMinuto a minuto:\nhttps://www.sofascore.com/es/football/team/deportiv
+ o-saprissa/6574
+END:VEVENT
+BEGIN:VEVENT
 UID:0ad2269278c27b76@saprissa-calendar.ec5987
 DTSTAMP:20261205T015413Z
 SUMMARY:Deportivo Saprissa - Inter San Carlos
@@ -439,17 +450,6 @@ LOCATION:Estadio Puente Piedra
 DESCRIPTION:Primera División - Torneo de Clausura\nEstado: programado\nMin
  uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
  sa/6574
-END:VEVENT
-BEGIN:VEVENT
-UID:9a794ca7936e6d2d@saprissa-calendar.ec5987
-DTSTAMP:20261222T090126Z
-SUMMARY:Chivas - Deportivo Saprissa
-DTSTART;TZID=America/Costa_Rica:20270225T200000
-DTEND;TZID=America/Costa_Rica:20270225T220000
-LOCATION:Estadio Akron\, Guadalajara
-DESCRIPTION:Primera División - Copa de Campeones Concacaf\nEstado: program
- ado\nMinuto a minuto:\nhttps://www.sofascore.com/es/football/team/deportiv
- o-saprissa/6574
 END:VEVENT
 BEGIN:VEVENT
 UID:ec579f0026d2f533@saprissa-calendar.ec5987

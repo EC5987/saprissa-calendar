@@ -148,8 +148,8 @@ DESCRIPTION:Primera División - Torneo de Apertura\nEstado: finalizado\nMin
 END:VEVENT
 BEGIN:VEVENT
 UID:af23efbb8764d034@saprissa-calendar.ec5987
-DTSTAMP:20261215T124510Z
-SUMMARY:Deportivo Saprissa - Cartaginés (2-2)
+DTSTAMP:20261222T220420Z
+SUMMARY:Deportivo Saprissa - CS Cartaginés (2-2)
 DTSTART;TZID=America/Costa_Rica:20260909T190600
 DTEND;TZID=America/Costa_Rica:20260909T210600
 LOCATION:Estadio Ricardo Saprissa Aymá
@@ -170,8 +170,8 @@ DESCRIPTION:Primera División - Torneo de Apertura\nEstado: finalizado\nMin
 END:VEVENT
 BEGIN:VEVENT
 UID:4ce10c67c19d3e85@saprissa-calendar.ec5987
-DTSTAMP:20261215T124510Z
-SUMMARY:Cartaginés - Deportivo Saprissa (3-2)
+DTSTAMP:20261222T220420Z
+SUMMARY:CS Cartaginés - Deportivo Saprissa (3-2)
 DTSTART;TZID=America/Costa_Rica:20260916T183000
 DTEND;TZID=America/Costa_Rica:20260916T203000
 LOCATION:Estadio José Rafael Fello Meza

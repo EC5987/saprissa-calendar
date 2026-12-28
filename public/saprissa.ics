@@ -335,8 +335,8 @@ DESCRIPTION:Primera División - Torneo de Apertura\nEstado: finalizado\nMin
 END:VEVENT
 BEGIN:VEVENT
 UID:066b704ace1c0bbc@saprissa-calendar.ec5987
-DTSTAMP:20261222T090125Z
-SUMMARY:POR DEFINIR - Deportivo Saprissa
+DTSTAMP:20261228T223456Z
+SUMMARY:Cartaginés - Deportivo Saprissa
 DTSTART;TZID=America/Costa_Rica:20261230T200000
 DTEND;TZID=America/Costa_Rica:20261230T220000
 LOCATION:Estadio Por definir
@@ -346,8 +346,8 @@ DESCRIPTION:Primera División - Torneo de Apertura\nEstado: programado\nMin
 END:VEVENT
 BEGIN:VEVENT
 UID:a3be6f324e2adc8a@saprissa-calendar.ec5987
-DTSTAMP:20261222T090125Z
-SUMMARY:Deportivo Saprissa - POR DEFINIR
+DTSTAMP:20261228T223456Z
+SUMMARY:Deportivo Saprissa - Cartaginés
 DTSTART;TZID=America/Costa_Rica:20270103T160000
 DTEND;TZID=America/Costa_Rica:20270103T180000
 LOCATION:Estadio Ricardo Saprissa

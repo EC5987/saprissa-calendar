@@ -335,22 +335,22 @@ DESCRIPTION:Primera División - Torneo de Apertura\nEstado: finalizado\nMin
 END:VEVENT
 BEGIN:VEVENT
 UID:066b704ace1c0bbc@saprissa-calendar.ec5987
-DTSTAMP:20261228T223456Z
-SUMMARY:Cartaginés - Deportivo Saprissa
+DTSTAMP:20261231T063648Z
+SUMMARY:C.S. Cartaginés - Deportivo Saprissa (1-1)
 DTSTART;TZID=America/Costa_Rica:20261230T200000
 DTEND;TZID=America/Costa_Rica:20261230T220000
-LOCATION:Estadio Por definir
-DESCRIPTION:Primera División - Torneo de Apertura\nEstado: programado\nMin
+LOCATION:Estadio José Rafael "Fello" Meza
+DESCRIPTION:Primera División - Torneo de Apertura\nEstado: finalizado\nMin
  uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
  sa/6574
 END:VEVENT
 BEGIN:VEVENT
 UID:a3be6f324e2adc8a@saprissa-calendar.ec5987
-DTSTAMP:20261228T223456Z
-SUMMARY:Deportivo Saprissa - Cartaginés
+DTSTAMP:20261231T063648Z
+SUMMARY:Deportivo Saprissa - C.S. Cartaginés
 DTSTART;TZID=America/Costa_Rica:20270103T160000
 DTEND;TZID=America/Costa_Rica:20270103T180000
-LOCATION:Estadio Ricardo Saprissa
+LOCATION:Estadio Ricardo Saprissa Ayma
 DESCRIPTION:Primera División - Torneo de Apertura\nEstado: programado\nMin
  uto a minuto:\nhttps://www.sofascore.com/es/football/team/deportivo-sapris
  sa/6574
